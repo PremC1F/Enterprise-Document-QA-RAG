@@ -313,42 +313,6 @@ Check API health status.
 ### GET `/`
 Get API information and available endpoints.
 
-## 🔮 Future Work
-
-- [ ] **Hybrid Retrieval**: Combine semantic + keyword (BM25) search
-- [ ] **Reranker**: Add cross-encoder for result reranking
-- [ ] **Cloud Vector Store**: Migrate to Pinecone/Weaviate
-- [ ] **Streaming Responses**: Implement streaming for LLM output
-- [ ] **Multi-modal**: Support for images and tables in PDFs
-- [ ] **Fine-tuning**: Domain-specific model fine-tuning
-- [ ] **Dashboard**: Web UI for queries and analytics
-- [ ] **Multi-language**: Support for non-English documents
-- [ ] **Query Expansion**: Automatic query refinement
-- [ ] **Caching**: Redis-based response caching
-
-## 🤝 Contributing
-
-Contributions are welcome! Please:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 👨‍💻 Author
-
-Built with ❤️ for enterprise AI applications.
-
-## 🙏 Acknowledgments
-
-- **LangChain**: Text splitting and document processing
-- **Sentence Transformers**: Efficient embedding generation
-- **FAISS**: Fast similarity search
 - **FastAPI**: Modern API framework
 - **Hugging Face**: Transformer models and tokenizers
 
