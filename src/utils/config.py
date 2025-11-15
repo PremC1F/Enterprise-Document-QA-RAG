@@ -1,0 +1,19 @@
+from pathlib import Path
+
+BASE_DIR = Path(__file__).parent.parent.parent
+DATA_DIR = BASE_DIR / "data"
+RAW_DOCS_DIR = DATA_DIR / "raw_docs"
+INTERNAL_DOCS_DIR = DATA_DIR / "internal_docs"
+VECTOR_STORE_DIR = BASE_DIR / "vector_store"
+PROCESSED_DOCS_PATH = DATA_DIR / "processed_docs.pkl"
+
+CHUNK_SIZE = 600
+CHUNK_OVERLAP = 100
+EMBEDDING_MODEL = "all-MiniLM-L12-v2"
+FAISS_INDEX_PATH = VECTOR_STORE_DIR / "faiss_index"
+TOP_K_RETRIEVAL = 3
+LLM_MODEL = "gpt2"
+MAX_CONTEXT_LENGTH = 2048
+TEMPERATURE = 0.7
+MAX_ANSWER_LENGTH = 256
+MIN_RELEVANCE_SCORE = 0.5
